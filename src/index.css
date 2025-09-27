@@ -1,9 +1,10 @@
 html,body {
   font-family: 'Poppins', sans-serif;
   line-height: 1.5;
-  max-width:1428px ;
+  max-width:1528px ;
   margin: 0px auto;
   font-size: 16px;
+  background: #F9FBFD;
 }
 
 
@@ -46,4 +47,6 @@ input, button, textarea, select {
   --Ap-medium-yellow:#FAD47F;
   --Ap-dark-yellow:#FBB957;
   --Ap-tint-t5:#fdf3dc;
+  --Ap-bannner-text:#21232f;
+
 }

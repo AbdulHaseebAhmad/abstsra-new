@@ -34,17 +34,21 @@
 
 @media (min-width: 768px) {
   .hsectionFour-outer-container {
+    padding: 3rem 1.5rem 0rem 1.5rem;
+    margin-bottom: 25px;
     .hsectionFour-inner-container {
       height: 100%;
       width: 100%;
 
       .top-heading {
-        width: 100%;
+        width: 95%;
         height: 100%;
-        padding-left: 50%;
-        // transform: translateX(50%);
+        // padding-left: 20%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
         .heading {
-          font-size: 1.3rem; // needs adjustment
+          font-size: 2.25rem; // needs adjustment
           line-height: 165.196%; // needs adjustment
         }
       }
@@ -63,12 +67,34 @@
 
 @media (min-width: 1024px) {
   .hsectionFour-outer-container {
+    margin-bottom: 80px;
     .hsectionFour-inner-container {
       .top-heading {
-        padding-left: 56%;
-
+        // padding-left: 38%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
         .heading {
-          font-size: 1.5rem; // needs adjustment
+          font-size: 2.5rem; // needs adjustment
+          line-height: 165.196%; // needs adjustment
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1140px) {
+  .hsectionFour-outer-container {
+    margin-bottom: 80px;
+    .hsectionFour-inner-container {
+      .top-heading {
+        // padding-right:4.5vw;
+        width: 95%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        .heading {
+          font-size: 3.5rem; // needs adjustment
           line-height: 165.196%; // needs adjustment
         }
       }

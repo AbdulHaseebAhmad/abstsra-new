@@ -1,0 +1,102 @@
+.hsectionTen-outer-container {
+  padding: 1.5rem;
+  .hsectionTen-inner-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 2.5rem;
+    .ten-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: start;
+      align-items: start;
+      gap: 1.7rem;
+      .ten-heading {
+        .heading {
+          color: var(--AP-sub-heading, #545454);
+          font-size: 1.3rem;
+          font-style: normal;
+          font-weight: 600;
+          line-height: 136%;
+        }
+      }
+
+      .ten-text {
+        .text {
+          color: var(--AP-sub-heading, #545454);
+          font-size: 1rem;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 165.196%;
+        }
+      }
+    }
+
+    .ten-img-container {
+      width: 100%;
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .hsectionTen-outer-container {
+    padding: 3.5rem;
+    .hsectionTen-inner-container {
+      gap: 3.5rem;
+      .ten-content {
+        gap: 2rem;
+        .ten-heading {
+          .heading {
+          }
+        }
+
+        .ten-text {
+          .text {
+          }
+        }
+      }
+
+      .ten-img-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+  .hsectionTen-outer-container {
+    padding:4rem 2rem;
+    .hsectionTen-inner-container {
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: center;
+       .ten-content {
+        padding: 1rem 0rem;
+        width: 50%;
+        max-width: 650px;
+        gap: 3rem;
+        .ten-heading {
+          .heading {
+            font-size: 1.5rem;
+          }
+        }
+        .ten-text {
+          .text {
+          }
+        }
+      }
+
+      .ten-img-container {
+        width: 45%;
+        max-width: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+  }
+}

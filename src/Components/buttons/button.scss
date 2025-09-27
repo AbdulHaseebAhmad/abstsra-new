@@ -33,26 +33,19 @@
     }
   }
 }
-// .button-container {
-//   background-color: var(--AP-yellow, #fbb957);
-//   display: flex;
-//   justify-content: center;
-//   align-items: center;
-//   width: 87%;
 
-//   .button {
-//     cursor: pointer;
-//     padding: 30px 40px;
-//     height: 100%;
-//     border: none;
-//     gap: 10px;
-//     align-self: stretch;
-//     color: var(AP-button-text, #404040);
-//     font-size: 24px;
-//     font-style: normal;
-//     font-weight: 600;
-//     line-height: normal;
-//     background-color: transparent;
-//     outline: none;
-//   }
-// }
+@media (min-width:1024px) {
+      .button-container{.button {
+      padding: 20px 0px;
+      font-size: 1.15rem;
+      }
+    }
+}
+
+@media (min-width:1140px) {
+      .button-container{.button {
+      padding: 24px 0px;
+      font-size: 1.5rem;
+      }
+    }
+}
