@@ -1,55 +1,54 @@
 .sectionTwo-outer-container {
-  padding: 1.5rem 1.5rem 0rem 1.5rem; // needs adjustment
-  margin-bottom: 50px;
+  padding: 1.5rem 1.5rem 0rem 1.5rem;
+  margin-bottom: 40px;
+  background-color: #f6f6f6;
   .sectionTwo-inner-container {
-    height: 100%;
-    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    gap: 1.5rem; 
+    gap: 1.5rem;
     .sectionTwo-left {
       display: flex;
       flex-direction: column;
-      gap: 0.9rem; 
+      gap: 0.9rem;
 
       .heading-left {
         color: var(--AP-sub-heading, #545454);
-        font-size: 1.3rem;  
+        font-size: 1.3rem;
         font-style: normal;
         font-weight: 700;
-        line-height: 165.196%; 
+        line-height: 165.196%;
       }
 
       .para-left {
         color: #545454;
-        font-size: 1rem;  
+        font-size: 1rem;
         font-style: normal;
         font-weight: 400;
-        line-height: 165.196%;  
+        line-height: 165.196%;
       }
     }
 
     .sectionTwo-right {
       display: flex;
       flex-direction: column;
-      gap: 0.9rem; 
+      gap: 0.9rem;
 
       .heading-right {
         color: var(--AP-sub-heading, #545454);
-        font-size: 1.3rem;  
+        font-size: 1.3rem;
         font-style: normal;
         font-weight: 700;
-        line-height: 165.196%; 
+        line-height: 165.196%;
       }
 
       .para-right {
         color: #545454;
-        font-size: 1rem;  
+        font-size: 1rem;
         font-style: normal;
         font-weight: 400;
-        line-height: 165.196%; 
+        line-height: 165.196%;
       }
     }
   }
@@ -57,33 +56,33 @@
 
 @media (min-width: 768px) {
   .sectionTwo-outer-container {
-    padding: 3rem 1.5rem 0rem 1.5rem;  
+    padding: 3rem 5vw 0rem 5vw;
     margin-bottom: 25px;
     .sectionTwo-inner-container {
+      gap: 5rem;
       flex-direction: row;
       justify-content: space-between;
       .sectionTwo-left {
-        min-width: 345px;
-        max-width: 450px;
         .heading-left {
-          font-size: 1.5rem;
-          line-height: 165.196%;  
+          font-size: 1.15rem;
+          line-height: 165.196%;
         }
 
         .para-left {
-          line-height: 165.196%;  
+          font-size: 0.95rem;
+          line-height: 165.196%;
         }
       }
       .sectionTwo-right {
-        min-width: 345px;
-        max-width: 450px;
         .heading-right {
-          font-size: 1.5rem;
-          line-height: 165.196%;  
+          font-size: 1.15rem;
+          line-height: 165.196%;
         }
 
         .para-right {
-          line-height: 165.196%; 
+          font-size: 0.95rem;
+
+          line-height: 165.196%;
         }
       }
     }
@@ -92,36 +91,38 @@
 
 @media (min-width: 1024px) {
   .sectionTwo-outer-container {
-    // padding: 6.5vw 4.5vw 0vw 4.5vw; // needs adjustment
-    margin-bottom: 80px;
-
+    padding: 3rem 5vw 0rem 5vw;
+    margin-bottom: 25px;
     .sectionTwo-inner-container {
-      gap: 5rem;
+      gap: 3rem;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
       .sectionTwo-left {
-        min-width: 400px;
-        gap: 2rem;
-        max-width: 480px;
-
+        min-height: 250px;
+        justify-content: center;
         .heading-left {
-          // font-size: 1.6rem;
-          line-height: 165.196%; // needs adjustment
-        }
-        .para-left {
           font-size: 1.15rem;
+          line-height: 165.196%;
+        }
+
+        .para-left {
+          font-size: 0.95rem;
           line-height: 165.196%;
         }
       }
       .sectionTwo-right {
-        min-width: 400px;
-        gap: 2rem;
-        max-width: 480px;
+        min-height: 250px;
+        justify-content: center;
+
         .heading-right {
-          // font-size: 1.6rem;
-          line-height: 165.196%; // needs adjustment
+          font-size: 1.15rem;
+          line-height: 165.196%;
+          margin-bottom: 1rem;
         }
 
         .para-right {
-          font-size: 1.15rem;
+          font-size: 0.95rem;
           line-height: 165.196%;
         }
       }
@@ -129,32 +130,35 @@
   }
 }
 
-@media (min-width: 1140px) {
+@media (min-width: 1440px) {
   .sectionTwo-outer-container {
-
+    padding: 5rem 0rem 6.5rem 0rem;
+    margin: 0px;
     .sectionTwo-inner-container {
+      gap: clamp(5rem, 20rem, 22rem);
+      justify-content: center;
       .sectionTwo-left {
-        max-width: 600px;
-        min-width: 480px;
+        max-width: 550px;
         gap: 2rem;
         .heading-left {
-          font-size: 2.25rem;
+          font-size: 2.09rem;
           line-height: 165.196%; // needs adjustment
         }
         .para-left {
-          font-size: 1.5rem;
+          font-size: 1.45rem;
         }
       }
       .sectionTwo-right {
-        max-width: 600px;
-        min-width: 480px;
+        max-width: 550px;
         gap: 2rem;
-
         .heading-right {
-          font-size: 2.25rem;
+          font-size: 2.09rem;
           line-height: 165.196%; // needs adjustment
+          width: 80%;
+          align-self: flex-start;
         }
         .para-right {
+          align-self: start;
           font-size: 1.5rem;
         }
       }

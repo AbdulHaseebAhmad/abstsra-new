@@ -1,5 +1,5 @@
 import React from "react";
-// import HsectionOne from "./Sections/SectionOne/1-HsectionOne";
+import HsectionOne from "./Sections/1-SectionOne/HsectionOne";
 import HsectionTwo from "./Sections/2-SectionTwo/HsectionTwo";
 import Hsectionthree from "./Sections/3-SectionThree/Hsectionthree";
 import HsectionFour from "./Sections/4-SectionsFour/HsectionFour";
@@ -17,7 +17,7 @@ import HsectionTwelve from "./Sections/12-SectionTwelve/HsectionTwelve";
 export default function HomePage() {
   return (
     <>
-      {/* <HsectionOne/> */}
+      <HsectionOne/>
       <HsectionTwo />
       <Hsectionthree />
       <HsectionFour />

@@ -35,7 +35,7 @@
     }
 
     .eleven-img-container {
-      width: 100%;
+      // width: 100%;
     }
   }
 }
@@ -49,6 +49,7 @@
         gap: 2rem;
         .eleven-heading {
           .heading {
+            font-size: 2rem;
           }
         }
 
@@ -59,7 +60,7 @@
       }
 
       .eleven-img-container {
-        width: 100%;
+        // width: 100%;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -68,34 +69,74 @@
   }
 }
 
-@media (min-width: 1024px) {
+// @media (min-width: 1024px) {
+//   .hsectionEleven-outer-container {
+//     padding: 2rem 0rem 2rem 1rem;
+//     .hsectionEleven-inner-container {
+//       display: flex;
+//       flex-direction: row;
+//       justify-content: space-between;
+//       // gap: 3rem;
+
+//       .eleven-content {
+//         width: 50%;
+//         // max-width: 650px;
+//         gap: 2rem;
+//         .eleven-heading {
+//           .heading {
+//             font-size: 2rem;
+//           }
+//         }
+//         .eleven-text {
+//           .text {
+//             font-size: 1.15rem;
+//           }
+//         }
+//       }
+
+//       .eleven-img-container {
+//         // width: 45%;
+//         max-width: 450px;
+//         display: flex;
+//         justify-content: center;
+//         align-items: center;
+//       }
+//     }
+//   }
+// }
+@media (min-width: 1440px) {
   .hsectionEleven-outer-container {
-    padding:3rem 0rem 3rem 3rem;
+    padding: 3.6rem 0rem 3.6rem 0rem;
+    display: flex;
+    justify-content: end;
     .hsectionEleven-inner-container {
+      width: 90%;
+      padding: 0px;
       display: flex;
       flex-direction: row;
-      justify-content: end;
-       .eleven-content {
-        width: 50%;
-        max-width: 650px;
+      justify-content: space-between;
+      .eleven-content {
+        padding: 5rem 0rem;
+        width: 70%;
+        max-width: 750px;
         gap: 3rem;
         .eleven-heading {
           .heading {
-            font-size: 1.5rem;
+            font-size: 3rem;
           }
         }
         .eleven-text {
           .text {
+            font-size: 1.5rem;
           }
         }
       }
 
       .eleven-img-container {
-        width: 45%;
-        max-width: 400px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
+       
+        img {
+          height:100%
+        }
       }
     }
   }

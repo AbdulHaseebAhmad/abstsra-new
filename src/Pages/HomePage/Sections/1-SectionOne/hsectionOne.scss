@@ -1,70 +1,184 @@
-
-  .sectionOne-outer-container {
+.sectionOne-outer-container {
   width: 100%;
-  padding: 82px 0px 90px 106px;
-  // padding: 5vw 0px 4vw 7vw;
+  padding: 2rem 1.5rem 3rem 1.5rem;
   background: var(--AP-gray, #4e4d4d);
-
+  margin-bottom: 40px;
   .sectionOne-inner-container {
     display: flex;
+    flex-direction: column;
+    gap: 35px;
     .sectionOne-left {
-    padding:50px 50px 0px 0px;
-    // padding:2.4vw 2.4vw 0px 0px;
-
       .left_top {
-        // max-width: 600px;
-        max-width: 100%;
         .one-top-heading {
           color: var(--AP-white, #fff);
-          font-size: 64px;
-            // font-size: clamp(1rem, 3.5rem, rem);
+          font-size: 2rem;
           font-style: normal;
           font-weight: 600;
-          line-height: 70px;
+          line-height: 135%;
         }
 
         .one-top-text {
-          margin-top: 18px;
+          margin-top: clamp(1rem, 4%, 3rem);
           color: var(--AP-white, #fff);
-          font-size: 32px;
+          font-size: 1.3rem;
           font-style: normal;
           font-weight: 600;
-          line-height: 50px;
+          line-height: 135%;
         }
 
         hr {
           max-width: 584px;
-          margin-top: 51px;
+          margin-top: clamp(1rem, 4%, 3rem);
           height: 2px;
           background: var(--AP-white, #fff);
         }
       }
 
       .left-bottom {
-        max-width: 600px;
+        margin-top: clamp(1rem, 4%, 3rem);
         .one-bottom-para {
-          margin-top: 31px;
           color: var(--AP-white, #fff);
-          font-size: 28px;
+          font-size: 1rem;
           font-style: normal;
           font-weight: 600;
-          line-height: 42px;
+          line-height: 145%;
         }
         .bottom-para-span {
           color: #fbb957;
         }
         .one-bottom-heading {
-          margin-top: 19px;
+          margin-top: clamp(1rem,4%,3rem);
           color: var(--AP-yellow, #fff);
-          font-size: 40px;
+          font-size: 1.5rem;
           font-style: normal;
           font-weight: 600;
-          line-height: 60px;
-          margin-bottom: 35px;
+          line-height: 165%;
+          margin-bottom: 15px;
+        }
+
+        .bt-container {
+          width: clamp(320px, 80%, 320px);
+          // margin: 0px auto;
         }
       }
     }
   }
 }
 
+@media (min-width: 768px) {
+  .sectionOne-outer-container {
+    padding: 3rem 1.5rem 3rem 1.5rem;
+    margin-bottom: 0px;
+    .sectionOne-inner-container {
+      gap: 50px;
+      .sectionOne-left {
+        .left_top {
+          .one-top-heading {
+            font-size: 3rem;
+            text-align: center;
+          }
 
+          .one-top-text {
+            margin-top: 1%;
+            font-size: 2rem;
+            text-align: center;
+          }
+
+          hr {
+            margin-top: 5%;
+            max-width: 1024px;
+            margin-bottom: 3%;
+          }
+        }
+
+        .left-bottom {
+          .one-bottom-para {
+            font-size: 1.25rem;
+            line-height: 155%;
+            text-align: center;
+          }
+          .bottom-para-span {
+          }
+          .one-bottom-heading {
+            margin-top: 2%;
+            font-size: 1.75rem;
+            margin-bottom: 2%;
+            text-align: center;
+          }
+
+          .bt-container {
+            width: clamp(320px, 50%, 400px);
+            margin: 0px auto;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1440px) {
+  .sectionOne-outer-container {
+    padding: 3rem 0rem 3rem 1.5rem;
+    .sectionOne-inner-container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 0px;
+      .sectionOne-left {
+        padding: 2rem 0rem 0rem 2rem;
+        width: 45%;
+        .left_top {
+          .one-top-heading {
+            width: 90%;
+            font-size: 4rem;
+            text-align: start;
+          }
+
+          .one-top-text {
+            margin-top: 2%;
+            width: 100%;
+            font-size: 1.95rem;
+            text-align: start;
+          }
+
+          hr {
+            max-width: 90%;
+            margin-top: 7.5%;
+            margin-bottom: 3.5%;
+          }
+        }
+
+        .left-bottom {
+          display: flex;
+          flex-direction: column;
+          width: 100%;
+
+          .one-bottom-para {
+            font-size: 1.45rem;
+            width: 90%;
+            text-align: start;
+          }
+
+          .one-bottom-heading {
+            font-size: 2.25rem;
+            margin-top: 2%;
+            text-align: start;
+          }
+
+          .bt-container {
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            width: 420px;
+            margin: 2% 40% 0% 0%;
+          }
+        }
+      }
+
+      .sectionOne-right {
+        width: 60%;
+      }
+    }
+  }
+}

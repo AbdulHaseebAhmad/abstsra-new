@@ -68,7 +68,7 @@
 @media (min-width: 1024px) {
   .card-container {
     max-width: 350px;
-    // gap: 0.5rem;
+    // gap: 1.05rem;
     margin: 0px auto;
 
     .img {
@@ -119,3 +119,34 @@
     }
   }
 }
+
+@media (min-width: 1440px) {
+  .card-container {
+    max-width: 350px;
+    margin: 0px auto;
+
+    .img {
+      img {
+        max-height: 135px;
+        height: 100px;
+        // border:1px solid red;
+      }
+    }
+
+    .card-ttile {
+      .titlle {
+        font-size: 2.09rem; // needs adjustment
+        line-height: 135.196%; // needs adjustment
+      }
+    }
+
+    .card-text {
+      .text {
+        font-size: 1.45rem;
+        line-height: 165.196%; // needs adjustment
+      }
+    }
+  }
+}
+
+

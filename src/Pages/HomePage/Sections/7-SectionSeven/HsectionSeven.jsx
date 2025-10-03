@@ -1,5 +1,5 @@
 import "./hsectionseven.scss";
-import image from "../../../../assets/sevenImg.svg";
+import image from "../../../../assets/s7.svg";
 export default function HsectionSeven() {
   return (
     <div className="hsectionSeven-outer-container">

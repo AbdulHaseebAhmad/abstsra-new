@@ -11,7 +11,7 @@ export default function HsectionSix() {
         <div className="sectionsix-bottom">
           <div className="bottom-left">
             <div className="email-bannner">
-              <p className="banner-text">Cc: assistant@apdt.abstrapoint.com</p>
+              <p className="banner-text">Cc: assistant@<span style={{fontStyle:'italic',fontWeight:'400'}}>mycompany</span>.com</p>
             </div>
           </div>
           <div className="bottom-right">

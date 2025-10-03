@@ -1,7 +1,7 @@
 .hsectionFour-outer-container {
   padding: 1.5rem 1.5rem 0rem 1.5rem;
   margin-bottom: 50px;
-
+  background-color: #F6F6F6;
   .hsectionFour-inner-container {
     height: 100%;
     width: 100%;
@@ -35,7 +35,7 @@
 @media (min-width: 768px) {
   .hsectionFour-outer-container {
     padding: 3rem 1.5rem 0rem 1.5rem;
-    margin-bottom: 25px;
+    // margin-bottom: 25px;
     .hsectionFour-inner-container {
       height: 100%;
       width: 100%;
@@ -65,27 +65,12 @@
   }
 }
 
-@media (min-width: 1024px) {
-  .hsectionFour-outer-container {
-    margin-bottom: 80px;
-    .hsectionFour-inner-container {
-      .top-heading {
-        // padding-left: 38%;
-        display: flex;
-        justify-content: end;
-        align-items: center;
-        .heading {
-          font-size: 2.5rem; // needs adjustment
-          line-height: 165.196%; // needs adjustment
-        }
-      }
-    }
-  }
-}
 
-@media (min-width: 1140px) {
+@media (min-width: 1440px) {
   .hsectionFour-outer-container {
-    margin-bottom: 80px;
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    // margin-bottom: 80px;
     .hsectionFour-inner-container {
       .top-heading {
         // padding-right:4.5vw;
@@ -97,6 +82,17 @@
           font-size: 3.5rem; // needs adjustment
           line-height: 165.196%; // needs adjustment
         }
+      }
+
+
+      .bottom-cards-container {
+        padding-left: clamp(4rem,23rem,25rem);
+        width: 97%;;
+        overflow-x: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
       }
     }
   }

@@ -7,7 +7,7 @@ export default function HsectionTwo() {
           <h3 className="heading-left">
             No manual entry. No errors. Just instant clarity.
           </h3>
-          <p className="para-left">
+          <p className="para-left" >
             Imagine LOIs that update your deal sheet - automatically.
           </p>
           <p className="para-left">

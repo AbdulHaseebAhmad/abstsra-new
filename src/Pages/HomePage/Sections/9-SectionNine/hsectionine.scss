@@ -69,54 +69,57 @@
   }
 }
 
-@media (min-width: 1024px) {
+// @media (min-width: 1024px) {
+//   .hsectionNine-outer-container {
+//     padding: 2rem 0rem 2rem 1rem;
+//     .hsectionNine-inner-container {
+//       display: flex;
+//       flex-direction: row;
+//       justify-content: space-between;
+//       // gap: 3rem;
+
+//       .nine-content {
+//         width: 50%;
+//         // max-width: 650px;
+//         gap: 2rem;
+//         .nine-heading {
+//           .heading {
+//             font-size: 2rem;
+//           }
+//         }
+//         .nine-text {
+//           .text {
+//             font-size: 1.15rem;
+//           }
+//         }
+//       }
+
+//       .nine-img-container {
+//         // width: 45%;
+//         max-width: 450px;
+//         display: flex;
+//         justify-content: center;
+//         align-items: center;
+//       }
+//     }
+//   }
+// }
+@media (min-width: 1440px) {
   .hsectionNine-outer-container {
-    padding: 2rem 0rem 2rem 1rem;
+    padding: 3.6rem 0rem 3.6rem 0rem;
+    display: flex;
+    justify-content: end;
     .hsectionNine-inner-container {
+      width: 90%;
+      padding: 0px;
       display: flex;
       flex-direction: row;
       justify-content: space-between;
-      // gap: 3rem;
-
       .nine-content {
-        width: 50%;
-        // max-width: 650px;
-        gap: 2rem;
-        .nine-heading {
-          .heading {
-            font-size: 2rem;
-          }
-        }
-        .nine-text {
-          .text {
-            font-size: 1.15rem;
-          }
-        }
-      }
-
-      .nine-img-container {
-        // width: 45%;
-        max-width: 450px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
-    }
-  }
-}
-@media (min-width: 1140px) {
-  .hsectionNine-outer-container {
-    padding: 1rem 0rem 1rem 2rem;
-    .hsectionNine-inner-container {
-      padding: 3rem 0rem;
-      display: flex;
-      flex-direction: row;
-      justify-content: space-between;
-
-      .nine-content {
+        padding: 5rem 0rem;
         width: 70%;
         max-width: 750px;
-        // gap: 3rem;
+        gap: 3rem;
         .nine-heading {
           .heading {
             font-size: 3rem;
@@ -130,12 +133,10 @@
       }
 
       .nine-img-container {
-        // width: 45%;
-        max-width: 700px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
        
+        img {
+          height:100%
+        }
       }
     }
   }

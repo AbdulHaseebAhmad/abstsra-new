@@ -1,6 +1,6 @@
 .hsectionSix-outer-container {
-  padding: 1.5rem 0rem 1.5rem 1.5rem;
-  margin-bottom: 50px;
+  padding: 1.5rem 1.5rem 1.5rem 1.5rem;
+  margin-bottom: 15px;
   .hsectionSix-inner-container {
     display: flex;
     flex-direction: column;
@@ -12,7 +12,7 @@
       .heading {
         color: var(--AP-sub-heading, #545454);
         text-align: start;
-        font-size: 1.3rem;
+        font-size: 1.45rem;
         font-style: normal;
         font-weight: 400;
         line-height: 165.196%;
@@ -28,15 +28,12 @@
       .bottom-left {
         width: 100%;
         display: flex;
-        justify-content: center;
+        justify-content: start;
         align-items: center;
         .email-bannner {
-          max-width: 350px;
-          background: linear-gradient(
-            90deg,
-            rgba(78, 77, 77, 0) 0%,
-            #b4b2b2 100%
-          );
+          width: clamp(350px,35vw,550px);
+          background-color: #dcdcdc;
+
           .banner-text {
             color: var(--Ap-bannner-text, #21232f);
             font-size: 0.85rem;
@@ -60,7 +57,7 @@
             text-align: start;
             font-size: 1.3rem;
             font-style: normal;
-            font-weight: 900;
+            font-weight: 600;
             line-height: 165.196%;
           }
         }
@@ -81,7 +78,7 @@
 @media (min-width: 768px) {
   .hsectionSix-outer-container {
     // padding: 3.5rem 0rem 1.5rem 3.5rem;
-    padding:3rem 0rem 0rem 1.5rem;;
+    padding: 3rem 0rem 0rem 1.5rem;
     margin-bottom: 25px;
     .hsectionSix-inner-container {
       gap: 2.7rem;
@@ -95,15 +92,15 @@
         width: 100%;
         display: flex;
         flex-wrap: wrap;
-        justify-content: center;
+        justify-content: start;
         align-items: center;
         gap: 2.5rem;
         .bottom-left {
           display: flex;
-          justify-content: center;
+          justify-content: start;
           align-items: center;
           .email-bannner {
-            max-width: 450px;
+            // max-width: 450px;
             .banner-text {
               font-size: 0.85rem;
               line-height: normal;
@@ -121,7 +118,7 @@
           .bottom-heading {
             .heading {
               text-align: start;
-              font-size: 2.25rem;
+              font-size: 2rem;
               line-height: 165.196%;
             }
           }
@@ -139,78 +136,16 @@
 }
 
 @media (min-width: 1024px) {
-  .hsectionSix-outer-container {
-    // padding: 4.5rem 3.4rem;
-    // padding:3.5rem 0rem rem;
-    margin-bottom: 80px;
-    .hsectionSix-inner-container {
-      gap: 4rem;
-      .sectionsix-heading {
-        width: 100%;
-        padding-left: 2rem;
-        .heading {
-          font-size: 2.5rem;
-        }
-      }
-      .sectionsix-bottom {
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: end;
-        align-items: center;
-        gap: 4.5rem;
-        .bottom-left {
-          width: 40%;
-          max-width: 45%;
-          display: flex;
-          justify-content: end;
-          align-items: center;
-          .email-bannner {
-            max-width: 550px;
-            .banner-text {
-              font-size: 1.15rem;
-              line-height: normal;
-              padding: 1.35rem 1.5rem;
-            }
-          }
-        }
 
-        .bottom-right {
-          width: 40%;
-          max-width: 45%;
-          display: flex;
-          flex-direction: column;
-          align-items: start;
-          justify-content: center;
-          gap: 1.9rem;
-          .bottom-heading {
-            .heading {
-              width: 90%;
-              text-align: start;
-              font-size: 2.5rem;
-              line-height: 165.196%;
-            }
-          }
-          .bottom-text {
-            .text {
-              max-width: 90%;
-              font-size: 1.15rem;
-              line-height: 165.2%;
-            }
-          }
-        }
-      }
-    }
-  }
+.hsectionSix-outer-container{
+      padding: 3.5rem;
+
+}
 }
 
-
-
-@media (min-width: 1140px) {
+@media (min-width: 1440px) {
   .hsectionSix-outer-container {
-    // padding: 4.5rem 3.4rem;
-    // padding-right: 0px;
-    padding:1.4rem;
+    padding: 1.4rem 1.4rem 1.4rem 0rem;
     margin-bottom: 80px;
     .hsectionSix-inner-container {
       gap: 4rem;
@@ -225,17 +160,22 @@
         width: 100%;
         display: flex;
         flex-wrap: wrap;
-        justify-content: end;
+        justify-content: start;
         align-items: center;
-        gap: 4.5rem;
+        gap: 0rem;
         .bottom-left {
           width: 40%;
-          max-width: 45%;
           display: flex;
-          justify-content: end;
+          justify-content: center;
           align-items: center;
           .email-bannner {
-            max-width: 550px;
+            max-width: none;
+            background-color: #dcdcdc;
+            width: 500px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             .banner-text {
               font-size: 1.5rem;
               line-height: normal;
@@ -246,18 +186,17 @@
 
         .bottom-right {
           width: 40%;
-          max-width: 45%;
           display: flex;
           flex-direction: column;
           align-items: start;
           justify-content: center;
-          gap: 1.9rem;
+          gap: 3rem;
           .bottom-heading {
             .heading {
               width: 90%;
               text-align: start;
-              font-size: 3.5rem;
-              line-height: 165.196%;
+              font-size: 3rem;
+              line-height: 145.196%;
             }
           }
           .bottom-text {

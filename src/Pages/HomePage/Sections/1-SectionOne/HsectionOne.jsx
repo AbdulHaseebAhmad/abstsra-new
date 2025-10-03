@@ -18,11 +18,13 @@ export default function HsectionOne() {
               auto-reminds you - so you never miss a deal{" "}
             </p>
             <h2 className="one-bottom-heading">AP DealTracker™ - APDT™</h2>
-            <Button/>
+            <div className="bt-container">
+              <Button />
+            </div>
           </div>
         </div>
         <div className="sectionOne-right">
-            <VideoPlayer/>
+          <VideoPlayer />
         </div>
       </div>
     </div>
