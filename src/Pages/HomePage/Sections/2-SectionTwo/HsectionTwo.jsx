@@ -3,6 +3,7 @@ export default function HsectionTwo() {
   return (
     <div className="sectionTwo-outer-container">
       <div className="sectionTwo-inner-container">
+        <div className="line"></div>
         <div className="sectionTwo-left">
           <h3 className="heading-left">
             No manual entry. No errors. Just instant clarity.

@@ -25,15 +25,15 @@
 
 @media (min-width: 768px) {
   .sectionThree-outer-container {
-    padding: 3rem 1.5rem 0rem 1.5rem;
+    padding: 3rem 1.5rem 3rem 1.5rem;
     margin-bottom: 25px;
     .sectionThree-inner-container {
       gap: 3.25rem;
       .three-title-container {
-        padding-left: 0vw;
+        padding-left: 0.5rem;
 
         .three-title {
-          font-size: 2rem;
+          font-size: 2.25rem;
           line-height: 165.196%;
         }
       }
@@ -47,11 +47,13 @@
 
 @media (min-width: 1024px) {
   .sectionThree-outer-container {
+        padding: 3rem 1.5rem 0rem 1.5rem;
+
     margin-bottom: 80px;
     .sectionThree-inner-container {
       gap: 5.25rem;
       .three-title-container {
-        padding-left: 10rem;
+        padding-left: 1.5rem;
 
         .three-title {
           // font-size: 1.5rem;

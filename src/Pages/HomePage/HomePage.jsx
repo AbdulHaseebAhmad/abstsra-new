@@ -13,6 +13,8 @@ import HsectionNine from "./Sections/9-SectionNine/HsectionNine";
 import HsectionEleven from "./Sections/11-SectionEleven/Hsectioneleven";
 import HsectionTen from "./Sections/10-SectionTen/HsectionTen";
 import HsectionTwelve from "./Sections/12-SectionTwelve/HsectionTwelve";
+import SectionFifteen from "./Sections/15-SectionFifteen/SectionFifteen";
+import HsectionSeventeen from "./Sections/17-SectionSeventeen/HsectionSeventeen";
 
 export default function HomePage() {
   return (
@@ -32,7 +34,9 @@ export default function HomePage() {
       <HSectionThirteen />
       <HsectionFive />
       {/**section Fourteen */}
+      <SectionFifteen/>
       <HSectionSixteen />
+      <HsectionSeventeen/>
     </>
   );
 }

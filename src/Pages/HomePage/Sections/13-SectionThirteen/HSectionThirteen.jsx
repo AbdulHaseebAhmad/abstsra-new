@@ -4,6 +4,7 @@ export default function HSectionThirteen() {
   return (
     <div className="hsectionThirteen-outter-container">
       <div className="hsectionThirteen-inner-container">
+        <div className="line"></div>
         <div className="sixteen-left">
           <div className="sixteen-heading">
             <h3 className="heading">Precision that Learns Your Business.</h3>
@@ -26,6 +27,7 @@ export default function HSectionThirteen() {
             </p>
           </div>
         </div>
+        <div className="line2"></div>
         <div className="sixteen-right">
           <div className="sixteen-heading">
             <h3 className="heading">Your Data.</h3>

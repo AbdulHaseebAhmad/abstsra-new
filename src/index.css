@@ -50,3 +50,10 @@ input, button, textarea, select {
   --Ap-bannner-text:#21232f;
 
 }
+
+@font-face {
+  font-family: "Nexa Bold";
+  src: url("./Fonts/NexaBold.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}

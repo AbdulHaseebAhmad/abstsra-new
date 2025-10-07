@@ -4,7 +4,7 @@ import "./videoplayer.scss"
 export default function VideoPlayer() {
   return (
     <div className="videoplayer-container">
-      <img src={playbutton} alt="play-button" className="videoplayer-button" />
+      {/* <img src={playbutton} alt="play-button" className="videoplayer-button" /> */}
       <img src={dummyImage} alt="video-player-space-holder" className="video"/>
     </div>
   );

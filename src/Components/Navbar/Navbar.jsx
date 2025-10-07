@@ -1,6 +1,7 @@
 import "./navbar.scss";
 import headerlogo from "../../assets/headerlogo.png";
 import { FaBars } from "react-icons/fa";
+import { Link  } from "react-router-dom";
 
 export default function Navbar() {
   return (
@@ -11,24 +12,24 @@ export default function Navbar() {
         </div>
         <div className="nav-link-container">
           <div className="link">
-            <a to={"/home"} className="text-[#545454] font-poppins">
+            <Link to={"/home"} className="text-[#545454] font-poppins no-underline">
               Home
-            </a>
+            </Link>
           </div>
           <div className="link">
-            <a to={"/home"} className="text-[#545454] font-poppins ">
+            <Link to="/home#testimonials" className="text-[#545454] font-poppins no-underline ">
               Testimonials
-            </a>
+            </Link>
           </div>
           <div className="link">
-            <a to={"/home"} className="text-[#545454] font-poppins">
+            <Link to={"/home#solutions"} className="text-[#545454] font-poppins no-underline">
               Solution
-            </a>
+            </Link>
           </div>
           <div className="link">
-            <a to={"/home"} className="text-[#545454] font-poppins">
+            <Link to={"/home#contact"} className="text-[#545454] font-poppins no-underline">
               Contact
-            </a>
+            </Link>
           </div>
         </div>
 

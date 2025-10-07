@@ -1,7 +1,7 @@
 import "./hsectionsix.scss";
 export default function HsectionSix() {
   return (
-    <div className="hsectionSix-outer-container">
+    <div className="hsectionSix-outer-container" id="solutions">
       <div className="hsectionSix-inner-container">
         <div className="sectionsix-heading">
           <h3 className="heading">

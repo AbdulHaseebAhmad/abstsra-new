@@ -1,5 +1,5 @@
 .hsectionTen-outer-container {
-  padding: 1.5rem;
+  padding: 1.5rem 1.5rem 1.5rem 0rem;
   .hsectionTen-inner-container {
     display: flex;
     flex-direction: column;
@@ -12,6 +12,7 @@
       justify-content: start;
       align-items: start;
       gap: 1.7rem;
+      padding-left: 1.5rem;
       .ten-heading {
         .heading {
           color: var(--AP-sub-heading, #545454);
@@ -41,11 +42,12 @@
 
 @media (min-width: 768px) {
   .hsectionTen-outer-container {
-    padding: 3.5rem;
+    padding: 3.5rem 3.5rem 3.5rem 0rem;
     .hsectionTen-inner-container {
       gap: 3.5rem;
       .ten-content {
         gap: 2rem;
+        padding-left: 3.5rem;
         .ten-heading {
           .heading {
             font-size: 2rem;
@@ -59,6 +61,7 @@
       }
 
       .ten-img-container {
+        width: 100%;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -70,6 +73,7 @@
 
 @media (min-width: 1440px) {
   .hsectionTen-outer-container {
+    padding-left: 0rem;
     margin:50px 0px 50px 0px;
     .hsectionTen-inner-container {
       display: flex;

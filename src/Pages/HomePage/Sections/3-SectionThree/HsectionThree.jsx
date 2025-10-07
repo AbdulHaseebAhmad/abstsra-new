@@ -8,7 +8,7 @@ export default function Hsectionthree() {
     <div className="sectionThree-outer-container">
       <div className="sectionThree-inner-container">
         <div className="three-title-container">
-          <h3 className="three-title">The <b>APDT™</b> solution is made for </h3>
+          <h3 className="three-title">The <b>APDT™</b> Solution is Made for </h3>
         </div>
         <div className="three-cards-container">
           <Card text={"Auto-capture LOIs, track every change, and keep your clients auto-informed"} title={'Brokers'} img={brokerimg}/>

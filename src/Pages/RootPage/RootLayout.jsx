@@ -13,7 +13,7 @@ const RootLayout = () => {
       </main>
 
       <footer className="">
-        &copy; 2025 My App
+        {/* &copy; 2025 My App */}
       </footer>
     </>
   );
